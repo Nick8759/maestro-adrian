@@ -373,3 +373,13 @@ h3{font-family:var(--serif);font-size:24px;line-height:1.2;font-weight:600}
   font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;text-decoration:none}
 .ai-warn__btn:hover{background:var(--gold-hi)}
 @media (max-width:760px){.ai-warn{margin:18px auto 22px;text-align:center}.ai-warn__btn{margin:8px 0 0}}
+/* Telefono: niente scorrimento laterale, contenuti perfettamente centrati */
+@media (max-width:640px){
+  html,body{overflow-x:hidden;max-width:100%}
+  @supports (overflow:clip){html,body{overflow-x:clip}}
+  body{position:relative;width:100%}
+  .cursor-glow{display:none!important}
+  .eyebrow,.hero__role,.footer__brand{padding-left:.34em}
+  .hero__role{padding-left:.38em}
+  .footer__brand{padding-left:.3em}
+}
